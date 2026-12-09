@@ -1,0 +1,2 @@
+
+document.addEventListener('DOMContentLoaded',()=>document.querySelectorAll('[data-demo-form]').forEach(form=>form.addEventListener('submit',e=>{e.preventDefault();if(!form.reportValidity())return;let p=form.querySelector('.form-feedback');if(p)p.textContent='Demo only: your information has not been sent or saved. Please contact the school office until a secure form service is connected.';form.reset()})));
